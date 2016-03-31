@@ -2,7 +2,7 @@
 
 - 定数化（し忘れがち）
 - 冗長な一時変数はいらない
-- 後々のことを考えると、`onOptionsItemSelected()`のid取得後の処理はswitchで書いた方が良い
+- 後々のことを考えると、`onOptionsItemSelected()`のid取得後の処理は`switch`で書いた方が良い
 - [コーディング規約（参考にしよう）](https://github.com/cookpad/styleguide/blob/master/java.ja.md)
 - [スプラッシュ画面はAndroidでは推奨してない（初期表示のなんか処理してる間に表示するための画面だしね）](http://qiita.com/glayash/items/646e5c0d5de82cfc17bc)
 - [アイコン作れるやつ（今後使ってみよう）](https://github.com/konifar/android-material-design-icon-generator-plugin)
