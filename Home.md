@@ -12,3 +12,4 @@
 - `layout_marginEnd`は昔のOSでは使えない
 - string.xmlでは`%s`、`%d`とかが使える
 - `default: break;`は「defaultでは何の処理もしません」っていう意思表示
+- [メソッド名のつけ方に迷ったらここみとく](http://qiita.com/KeithYokoma/items/2193cf79ba76563e3db6)
