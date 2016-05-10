@@ -10,3 +10,4 @@
 - 文言はstring.xmlでまとめておくと、後々文言のみをなおしたいってなったときにラクチン
 - idはユニーク
 - `layout_marginEnd`は昔のOSでは使えない
+- string.xmlでは`%s`とかが使える
