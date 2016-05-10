@@ -10,4 +10,5 @@
 - 文言はstring.xmlでまとめておくと、後々文言のみをなおしたいってなったときにラクチン
 - idはユニーク
 - `layout_marginEnd`は昔のOSでは使えない
-- string.xmlでは`%s`とかが使える
+- string.xmlでは`%s`、`%d`とかが使える
+- `default: break;`は「defaultでは何の処理もしません」っていう意思表示
