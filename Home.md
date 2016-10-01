@@ -14,3 +14,6 @@
 - `default: break;`は「defaultでは何の処理もしません」っていう意思表示
 - [メソッド名のつけ方に迷ったらここみとく](http://qiita.com/KeithYokoma/items/2193cf79ba76563e3db6)
 - 変数名をつけるとき、 `TextView lastMonth = ほにゃらら;` よりも `TextView lastMonthTextView = ほにゃらら;` の方がGood
+
+- 早期returnのほうが見やすい
+- `Button button = (Button) findViewById(R.id.button);` でキャストしなくてはいけない理由は、 `setOnClickListener`が `Button` じゃないと使えないから。むしろ `setOnClickListener` を使わないんだったらキャストする必要もない？！
